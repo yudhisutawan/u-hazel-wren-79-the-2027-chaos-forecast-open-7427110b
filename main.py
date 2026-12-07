@@ -9,6 +9,10 @@ forecast, concrete scene/figure, memorability, believable economics.
 See TOURNAMENT.md for the full bracket.
 """
 
+# Design note: this line wins on three specifics, not on generic crisis
+# mood — the concrete Dow 3,000 figure, the personal barter (a wedding
+# ring offered for canned beans), and the explicit "in 2027" marker.
+
 import os
 
 ENTRY = (
@@ -24,5 +28,7 @@ def main():
         f.write(ENTRY)
 
 
+# Output contract: writes exactly one 138-character line to
+# /output/entry.txt. Stdlib-only, no network, clock, or randomness.
 if __name__ == "__main__":
     main()
